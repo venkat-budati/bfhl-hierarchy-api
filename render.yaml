@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: srm-bfhl-challenge
+    env: node
+    buildCommand: npm install && npm run build
+    startCommand: npm run start
+    envVars:
+      - key: USER_FULL_NAME
+        sync: false
+      - key: USER_DOB_DDMMYYYY
+        sync: false
+      - key: COLLEGE_EMAIL
+        sync: false
+      - key: COLLEGE_ROLL_NUMBER
+        sync: false
